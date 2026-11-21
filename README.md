@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**yuvi91827-afk/yuvi91827-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Yuvraj Singh! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- B.Tech CSE (AI & ML) Student at K.R. Mangalam University, Gurugram.
+- Currently learning Python, Linux, Git and GitHub workflows.
+- Interested in Artificial Intelligence, Machine Learning and Software Development.
+- Exploring new technologies and building practical projects.
+
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner) |
+| Tools | Git, GitHub, VS Code, Linux Terminal |
+| Other Skills | HTML, CSS, Markdown |
+| Concepts | File Handling, Git Workflows, Problem Solving |
+
+## Featured Projects
+
+- [CSE103 Lab - LAB 3](https://github.com/yuvi91827-afk/-cse103-lab-LAB3)
+
+  Git workflows, Python programming and Markdown documentation.
+
+- [My First Repository](https://github.com/yuvi91827-afk/my_first_repo)
+
+  A beginner project for learning Git and GitHub.
+
+## Currently Working On
+
+- Semester 1 programming lab projects.
+- Improving Python programming skills.
+- Learning Linux commands and Git workflows.
+
+## Connect With Me
+
+- GitHub: https://github.com/yuvi91827-afk
+- LinkedIn: Add your LinkedIn profile URL here.
+- Email: yuvi91827@gmail.com
