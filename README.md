@@ -27,6 +27,14 @@
 
   A beginner project for learning Git and GitHub.
 
+  
+## Connect With Me
+
+- GitHub: https://github.com/yuvi91827-afk
+- LinkedIn: https://www.linkedin.com/in/yuvraj-singh-250263431/
+- Email: yuvi91827@gmail.com
+
+
 ## Currently Working On
 
 - Semester 1 programming lab projects.
